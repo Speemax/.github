@@ -1,19 +1,12 @@
-&#x20;\<p align="center">   \<img src="[https://ik.imagekit.io/speemax/speemax_logos/speemax_banner.png](https://ik.imagekit.io/speemax/speemax_logos/speemax_banner.png)" width="100%" alt="Speemax Technologies" /> \</p>
+<p align="center">   <img src="https://ik.imagekit.io/speemax/speemax_logos/speemax_banner.png" width="100%" alt="Speemax Technologies" /> </p>
 
-\<h1 align="center">Speemax Technologies\</h1>
+<h1 align="center">Speemax Technologies</h1>
 
-\<p align="center">
-&#x20; \<strong>Product Engineering · AI Systems · Cybersecurity\</strong>
-\</p>
+<p align="center">   <strong>Product Engineering · AI Systems · Cybersecurity</strong> </p>
 
-\<p align="center">
-&#x20; Engineering scalable digital products and secure technology infrastructure for modern businesses.
-\</p>
+<p align="center">   Engineering scalable digital products and secure technology infrastructure for modern businesses. </p>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=26&duration=3200&pause=1400&color=FFFFFF&center=true&vCenter=true&width=850&lines=Build.+Secure.+Scale.;Engineering+Products+That+Move+Businesses+Forward;Intelligent+Systems.+Scalable+Infrastructure.;Secure+Engineering+for+Modern+Technology;From+Product+Ideas+to+Production+Systems](https://readme-typing-svg.demolab.com?font=Inter\&weight=600\&size=26\&duration=3200\&pause=1400\&color=FFFFFF\&center=true\&vCenter=true\&width=850\&lines=Build.+Secure.+Scale.;Engineering+Products+That+Move+Businesses+Forward;Intelligent+Systems.+Scalable+Infrastructure.;Secure+Engineering+for+Modern+Technology;From+Product+Ideas+to+Production+Systems)" alt="Speemax engineering focus" />
-\</p>
-
+<p align="center">   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=26&duration=3200&pause=1400&color=FFFFFF&center=true&vCenter=true&width=850&lines=Build.+Secure.+Scale.;Engineering+Products+That+Move+Businesses+Forward;Intelligent+Systems.+Scalable+Infrastructure.;Secure+Engineering+for+Modern+Technology;From+Product+Ideas+to+Production+Systems" alt="Speemax engineering focus" /> </p>
 ---
 
 ## About Speemax
@@ -85,9 +78,7 @@ A scalable UI engineering system focused on reusable component libraries, consis
 
 ## Technology Stack
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=nextjs,react,typescript,nodejs,tailwind,docker,postgres,linux,vercel,github&perline=10](https://skillicons.dev/icons?i=nextjs,react,typescript,nodejs,tailwind,docker,postgres,linux,vercel,github\&perline=10)" alt="Speemax technology stack" />
-\</p>
+<p align="center">   <img src="https://skillicons.dev/icons?i=nextjs,react,typescript,nodejs,tailwind,docker,postgres,linux,vercel,github&perline=10" alt="Speemax technology stack" /> </p>
 
 Our engineering stack is selected around the requirements of each product, with an emphasis on modern frameworks, maintainable architecture, reliable infrastructure, and efficient delivery.
 
@@ -134,17 +125,11 @@ Our development practices are built around repeatable and collaborative engineer
 
 ## GitHub Activity
 
-\<p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/Speemax/.github/main/profile-summary-card-output/2077/1-repos-per-language.svg](https://raw.githubusercontent.com/Speemax/.github/main/profile-summary-card-output/2077/1-repos-per-language.svg)" alt="Repository languages" />
-&#x20; \<img src="[https://raw.githubusercontent.com/Speemax/.github/main/profile-summary-card-output/2077/2-most-commit-language.svg](https://raw.githubusercontent.com/Speemax/.github/main/profile-summary-card-output/2077/2-most-commit-language.svg)" alt="Most used commit languages" />
-&#x20; \<img src="[https://raw.githubusercontent.com/Speemax/.github/main/profile-summary-card-output/2077/3-stats.svg](https://raw.githubusercontent.com/Speemax/.github/main/profile-summary-card-output/2077/3-stats.svg)" alt="GitHub statistics" />
-&#x20; \<img src="[https://raw.githubusercontent.com/Speemax/.github/main/profile-summary-card-output/2077/4-productive-time.svg](https://raw.githubusercontent.com/Speemax/.github/main/profile-summary-card-output/2077/4-productive-time.svg)" alt="Productive time" />
-\</p>
+<p align="center">   <img src="https://raw.githubusercontent.com/Speemax/.github/main/profile-summary-card-output/2077/1-repos-per-language.svg" alt="Repository languages" />   <img src="https://raw.githubusercontent.com/Speemax/.github/main/profile-summary-card-output/2077/2-most-commit-language.svg" alt="Most used commit languages" />   <img src="https://raw.githubusercontent.com/Speemax/.github/main/profile-summary-card-output/2077/3-stats.svg" alt="GitHub statistics" />   <img src="https://raw.githubusercontent.com/Speemax/.github/main/profile-summary-card-output/2077/4-productive-time.svg" alt="Productive time" /> </p>
 
 ## Contribution Activity
 
-\<p align="center">   \<img src="[https://raw.githubusercontent.com/Speemax/.github/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Speemax/.github/output/github-contribution-grid-snake-dark.svg)" alt="GitHub contribution activity" /> \</p>
-
+<p align="center">   <img src="https://raw.githubusercontent.com/Speemax/.github/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution activity" /> </p>
 ---
 
 ## Open Source
@@ -196,16 +181,6 @@ Please do not disclose security vulnerabilities through public GitHub issues.
 
 ## Connect With Speemax
 
-\<p align="center">
-&#x20; \<a href="[https://www.speemax.com](https://www.speemax.com)">Website\</a> ·
-&#x20; \<a href="[https://github.com/Speemax](https://github.com/Speemax)">GitHub\</a> ·
-&#x20; \<a href="mailto\:info\@speemax.com">Email\</a>
-\</p>
+<p align="center">   <a href="https://speemax.com">Website</a> ·   <a href="https://github.com/Speemax">GitHub</a> ·   <a href="mailto:info@speemax.com">Email</a> </p>
 
-\<p align="center">
-&#x20; \<strong>Speemax Technologies\</strong>
-&#x20; \<br />
-&#x20; Build. Secure. Scale.
-&#x20; \<br />
-&#x20; \<sub>Engineering the foundations of tomorrow's digital products.\</sub>
-\</p>
+<p align="center">   <strong>Speemax Technologies</strong>   <br />   Build. Secure. Scale.   <br />   <sub>Engineering the foundations of tomorrow's digital products.</sub> </p>
