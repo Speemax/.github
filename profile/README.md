@@ -1,4 +1,4 @@
-<p align="center">   <img src="https://ik.imagekit.io/speemax/speemax_logos/speemax_banner.png" width="100%" alt="Speemax Technologies" /> </p>
+<p align="center">   <img src="https://ik.imagekit.io/speemax/speemax_logos/Speemax%20Technologies%20LinkedIn%20Banner.png" width="100%" alt="Speemax Technologies" /> </p>
 
 <h1 align="center">Speemax Technologies</h1>
 
@@ -7,6 +7,7 @@
 <p align="center">   Engineering scalable digital products and secure technology infrastructure for modern businesses. </p>
 
 <p align="center">   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=26&duration=3200&pause=1400&color=FFFFFF&center=true&vCenter=true&width=850&lines=Build.+Secure.+Scale.;Engineering+Products+That+Move+Businesses+Forward;Intelligent+Systems.+Scalable+Infrastructure.;Secure+Engineering+for+Modern+Technology;From+Product+Ideas+to+Production+Systems" alt="Speemax engineering focus" /> </p>
+
 ---
 
 ## About Speemax
@@ -123,13 +124,23 @@ Our development practices are built around repeatable and collaborative engineer
 
 ---
 
-## GitHub Activity
+## GitHub Metrics Dashboard
 
-<p align="center">   <img src="https://raw.githubusercontent.com/Speemax/.github/main/profile-summary-card-output/2077/1-repos-per-language.svg" alt="Repository languages" />   <img src="https://raw.githubusercontent.com/Speemax/.github/main/profile-summary-card-output/2077/2-most-commit-language.svg" alt="Most used commit languages" />   <img src="https://raw.githubusercontent.com/Speemax/.github/main/profile-summary-card-output/2077/3-stats.svg" alt="GitHub statistics" />   <img src="https://raw.githubusercontent.com/Speemax/.github/main/profile-summary-card-output/2077/4-productive-time.svg" alt="Productive time" /> </p>
+<p align="center">
+
+![](https://raw.githubusercontent.com/Speemax/.github/main/profile-summary-card-output/2077/1-repos-per-language.svg)
+![](https://raw.githubusercontent.com/Speemax/.github/main/profile-summary-card-output/2077/2-most-commit-language.svg)
+![](https://raw.githubusercontent.com/Speemax/.github/main/profile-summary-card-output/2077/3-stats.svg)
+![](https://raw.githubusercontent.com/Speemax/.github/main/profile-summary-card-output/2077/4-productive-time.svg)
+
+</p>
+
+---
 
 ## Contribution Activity
 
 <p align="center">   <img src="https://raw.githubusercontent.com/Speemax/.github/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution activity" /> </p>
+
 ---
 
 ## Open Source
@@ -181,6 +192,6 @@ Please do not disclose security vulnerabilities through public GitHub issues.
 
 ## Connect With Speemax
 
-<p align="center">   <a href="https://speemax.com">Website</a> ·   <a href="https://github.com/Speemax">GitHub</a> ·   <a href="mailto:info@speemax.com">Email</a> </p>
+<p align="center">   <a href="https://www.speemax.com">Website</a> ·   <a href="https://github.com/Speemax">GitHub</a> ·   <a href="mailto:info@speemax.com">Email</a> </p>
 
-<p align="center">   <strong>Speemax Technologies</strong>   <br />   Build. Secure. Scale.   <br />   <sub>Engineering the foundations of tomorrow's digital products.</sub> </p>
+<p align="center">   <strong>Speemax Technologies</strong>   <br />   Software Engineering & Product Development   <br />   <sub>Engineering the foundations of tomorrow's digital products.</sub> </p>
