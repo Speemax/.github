@@ -1,218 +1,211 @@
-<p align="center">
-<img src="https://ik.imagekit.io/speemax/speemax_logos/speemax_banner.png" width="100%" alt="Speemax Technologies"/>
-</p>
+&#x20;\<p align="center">   \<img src="[https://ik.imagekit.io/speemax/speemax_logos/speemax_banner.png](https://ik.imagekit.io/speemax/speemax_logos/speemax_banner.png)" width="100%" alt="Speemax Technologies" /> \</p>
 
-<h1 align="center">Speemax Technologies</h1>
+\<h1 align="center">Speemax Technologies\</h1>
 
-<p align="center">
-Remote-First Software Engineering & Cybersecurity
-</p>
+\<p align="center">
+&#x20; \<strong>Product Engineering · AI Systems · Cybersecurity\</strong>
+\</p>
 
-<p align="center">
+\<p align="center">
+&#x20; Engineering scalable digital products and secure technology infrastructure for modern businesses.
+\</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=26&duration=3200&pause=1400&color=FFFFFF&center=true&vCenter=true&width=850&lines=Build+Secure+Systems;Cybersecurity+Driven+Engineering;Remote+Engineering+for+Modern+Startups;Software+That+Scales+Under+Pressure;Secure+Architecture+for+the+Future" />
-
-</p>
-
----
-
-# About Speemax
-
-Speemax Technologies is a **remote-first software engineering and cybersecurity company** helping startups and modern technology teams build **secure, scalable, and resilient software systems**.
-
-Our work combines **software engineering, cloud infrastructure, and cybersecurity thinking** from the start.
-
-The result is software that is:
-
-• secure by design  
-• built for scale  
-• maintainable long-term  
-• production-ready  
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=26&duration=3200&pause=1400&color=FFFFFF&center=true&vCenter=true&width=850&lines=Build.+Secure.+Scale.;Engineering+Products+That+Move+Businesses+Forward;Intelligent+Systems.+Scalable+Infrastructure.;Secure+Engineering+for+Modern+Technology;From+Product+Ideas+to+Production+Systems](https://readme-typing-svg.demolab.com?font=Inter\&weight=600\&size=26\&duration=3200\&pause=1400\&color=FFFFFF\&center=true\&vCenter=true\&width=850\&lines=Build.+Secure.+Scale.;Engineering+Products+That+Move+Businesses+Forward;Intelligent+Systems.+Scalable+Infrastructure.;Secure+Engineering+for+Modern+Technology;From+Product+Ideas+to+Production+Systems)" alt="Speemax engineering focus" />
+\</p>
 
 ---
 
-# Global Reach
+## About Speemax
 
-| Metric | Value |
-|------|------|
-| Projects Delivered | 30+ |
-| Countries Served | 10+ |
-| Years Operating | 3+ |
-| Remote Delivery | 100% |
+**Speemax Technologies** is a remote-first technology and software engineering company focused on designing, building, and evolving digital products and technology systems.
 
----
+We work across **product engineering, software architecture, AI-powered applications, cloud infrastructure, and cybersecurity-conscious development**.
 
-# Technology Stack
+Our objective is to help startups, businesses, and technology teams transform ideas into dependable software products and build the technical foundations required to grow.
 
-<p align="center">
+We approach engineering with a focus on:
 
-<img src="https://skillicons.dev/icons?i=nextjs,react,typescript,nodejs,tailwind,docker,postgres,linux,vercel,github&perline=10" />
+- **Scalability** — designing systems that can evolve with business requirements.
+- **Security** — integrating security considerations throughout the engineering lifecycle.
+- **Performance** — building responsive, efficient, and production-conscious applications.
+- **Maintainability** — creating modular architectures and sustainable codebases.
+- **Reliability** — prioritising testing, observability, and operational readiness.
 
-</p>
+## What We Build
 
----
+### Product & Software Engineering
 
-# GitHub Metrics Dashboard
+- SaaS platforms and business applications
+- Custom web applications and digital platforms
+- Frontend architecture and reusable UI systems
+- API-driven applications and integrations
+- E-commerce and business automation systems
 
-<p align="center">
+### AI & Intelligent Systems
 
-![](https://raw.githubusercontent.com/Speemax/.github/main/profile-summary-card-output/2077/1-repos-per-language.svg)
-![](https://raw.githubusercontent.com/Speemax/.github/main/profile-summary-card-output/2077/2-most-commit-language.svg)
-![](https://raw.githubusercontent.com/Speemax/.github/main/profile-summary-card-output/2077/3-stats.svg)
-![](https://raw.githubusercontent.com/Speemax/.github/main/profile-summary-card-output/2077/4-productive-time.svg)
+- AI-powered applications and workflows
+- Intelligent developer tools
+- AI integrations and automation
+- Knowledge and data-driven systems
 
-</p>
+### Infrastructure & Cybersecurity
 
----
-
-# Contribution Activity
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Speemax/.github/output/github-contribution-grid-snake-dark.svg" alt="snake animation" />
-</p>
-
----
-
-# Featured Projects
-
-### NomWeg
-
-A platform designed for **remote workers and digital nomads** to build meaningful relationships across borders.
-
-### DevBuddy
-
-An **all-in-one developer platform** bringing together coding utilities, productivity tools, and developer workflows.
+- Cloud-ready application architecture
+- CI/CD and engineering automation
+- Secure application development
+- Infrastructure and deployment workflows
+- Application security and engineering risk awareness
 
 ---
 
-# Engineering Principles
+## Products & Engineering Initiatives
 
-### Security by Default
+We develop independent products and internal engineering systems within the Speemax ecosystem.
 
-Security is integrated into architecture from day one.
+### PR Intelligence
 
-### Performance First
+**AI Engineering Risk Intelligence | In Development**
 
-Systems should be optimized for real-world performance.
+An engineering intelligence platform designed to help development teams understand codebase risks, technical debt, pull request impact, and application health.
 
-### Remote-First Collaboration
+### Strenq AI
 
-Engineering workflows are built for distributed teams.
+**AI-Powered Developer Platform | In Development**
 
-### Pragmatic Engineering
+An AI-driven developer environment exploring local AI workflows, codebase understanding, technical knowledge management, and developer productivity.
 
-We focus on systems that **work in production environments**.
+### Speemax UI
 
-### Maintainable Systems
+**UI Engineering & Design System | In Development**
 
-Code should be readable, testable, and maintainable long-term.
-
----
-
-# Open Source
-
-Speemax believes in contributing back to the developer ecosystem.
-
-Some internal tooling and utilities will gradually be released as **open-source projects** to help developers and engineering teams.
-
-Future open-source areas include:
-
-• developer productivity tools  
-• infrastructure automation utilities  
-• security automation scripts  
-• internal engineering frameworks  
+A scalable UI engineering system focused on reusable component libraries, consistent design systems, modular frontend architecture, and shared UI infrastructure across applications.
 
 ---
 
-# Engineering Workflow
+## Technology Stack
 
-Our workflow integrates modern engineering practices:
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=nextjs,react,typescript,nodejs,tailwind,docker,postgres,linux,vercel,github&perline=10](https://skillicons.dev/icons?i=nextjs,react,typescript,nodejs,tailwind,docker,postgres,linux,vercel,github\&perline=10)" alt="Speemax technology stack" />
+\</p>
 
-• Git-based development  
-• CI/CD pipelines  
-• automated testing  
-• infrastructure as code  
-• security reviews  
-• monitoring and observability  
+Our engineering stack is selected around the requirements of each product, with an emphasis on modern frameworks, maintainable architecture, reliable infrastructure, and efficient delivery.
 
 ---
 
-# Contributing
+## Engineering Principles
 
-We welcome contributions from developers around the world.
+### Security by Design
 
-To contribute:
+Security is considered throughout architecture, implementation, deployment, and maintenance — not treated as an afterthought.
 
-1. Fork the repository  
-2. Create a feature branch  
-3. Implement improvements  
-4. Submit a pull request  
+### Architecture Before Complexity
 
-All contributions should follow:
+We favour clear system boundaries, modular components, and maintainable foundations over unnecessary complexity.
 
-• clean code practices  
-• clear documentation  
-• security awareness  
+### Performance in Production
 
----
+Our engineering decisions consider real-world performance, user experience, reliability, and operational requirements.
 
-# Security Policy
+### Build for Evolution
 
-If you discover a security issue in any repository:
+We design software with the expectation that products, teams, and business requirements will change.
 
-Please report it responsibly to:
+### Practical Innovation
 
-```
-
-security@speemax.com
-
-```
-
-Do **not open public issues for security vulnerabilities**.
+We explore emerging technologies when they solve meaningful problems and create measurable value.
 
 ---
 
-# Roadmap
+## Engineering Workflow
 
-Upcoming development areas include:
+Our development practices are built around repeatable and collaborative engineering processes.
 
-• DevBuddy developer platform expansion  
-• internal cybersecurity tooling  
-• infrastructure automation systems  
-• developer experience improvements  
-• open-source engineering utilities  
-
----
-
-# Hiring
-
-Speemax is expanding its engineering team.
-
-Soon we will be interested in engineers experienced in:
-
-• TypeScript / Next.js  
-• backend systems engineering  
-• DevOps infrastructure  
-• cloud architecture  
-• cybersecurity engineering  
-
-Interested candidates may reach out through our website.
+- Git-based version control and code reviews
+- Modular application architecture
+- Automated testing and quality checks
+- CI/CD and deployment automation
+- Environment and infrastructure management
+- Security-conscious development practices
+- Monitoring and observability
+- Technical documentation and maintenance
 
 ---
 
-# Connect
+## GitHub Activity
 
-Website  
-https://www.speemax.com
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/Speemax/.github/main/profile-summary-card-output/2077/1-repos-per-language.svg](https://raw.githubusercontent.com/Speemax/.github/main/profile-summary-card-output/2077/1-repos-per-language.svg)" alt="Repository languages" />
+&#x20; \<img src="[https://raw.githubusercontent.com/Speemax/.github/main/profile-summary-card-output/2077/2-most-commit-language.svg](https://raw.githubusercontent.com/Speemax/.github/main/profile-summary-card-output/2077/2-most-commit-language.svg)" alt="Most used commit languages" />
+&#x20; \<img src="[https://raw.githubusercontent.com/Speemax/.github/main/profile-summary-card-output/2077/3-stats.svg](https://raw.githubusercontent.com/Speemax/.github/main/profile-summary-card-output/2077/3-stats.svg)" alt="GitHub statistics" />
+&#x20; \<img src="[https://raw.githubusercontent.com/Speemax/.github/main/profile-summary-card-output/2077/4-productive-time.svg](https://raw.githubusercontent.com/Speemax/.github/main/profile-summary-card-output/2077/4-productive-time.svg)" alt="Productive time" />
+\</p>
 
-Email  
-info@speemax.com
+## Contribution Activity
 
-GitHub  
-https://github.com/speemax
+\<p align="center">   \<img src="[https://raw.githubusercontent.com/Speemax/.github/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Speemax/.github/output/github-contribution-grid-snake-dark.svg)" alt="GitHub contribution activity" /> \</p>
 
 ---
 
-<p align="center">
-Building secure software for a connected world.
-</p>
+## Open Source
+
+We believe in contributing to the broader engineering ecosystem.
+
+As our internal engineering capabilities mature, we intend to release selected tools, libraries, utilities, and frameworks as open-source projects.
+
+Areas of interest include:
+
+- Reusable UI components and design systems
+- Developer productivity tools
+- Engineering automation utilities
+- Infrastructure tooling
+- Security and code quality utilities
+
+Open-source releases will be published through our GitHub organisation as projects become ready for external use.
+
+---
+
+## Collaboration
+
+We are interested in connecting with:
+
+- Software development agencies
+- Technology startups
+- Product teams
+- Engineering leaders
+- Independent developers
+- Organisations exploring AI-powered software solutions
+
+We welcome conversations around engineering partnerships, product development, technical collaboration, and open-source contributions.
+
+For business and partnership enquiries, reach out through our website or email.
+
+---
+
+## Security
+
+We take responsible security disclosure seriously.
+
+If you discover a potential security vulnerability in a Speemax repository, please report it privately:
+
+[**security@speemax.com**](mailto\:security@speemax.com)
+
+Please do not disclose security vulnerabilities through public GitHub issues.
+
+---
+
+## Connect With Speemax
+
+\<p align="center">
+&#x20; \<a href="[https://www.speemax.com](https://www.speemax.com)">Website\</a> ·
+&#x20; \<a href="[https://github.com/Speemax](https://github.com/Speemax)">GitHub\</a> ·
+&#x20; \<a href="mailto\:info\@speemax.com">Email\</a>
+\</p>
+
+\<p align="center">
+&#x20; \<strong>Speemax Technologies\</strong>
+&#x20; \<br />
+&#x20; Build. Secure. Scale.
+&#x20; \<br />
+&#x20; \<sub>Engineering the foundations of tomorrow's digital products.\</sub>
+\</p>
